@@ -1,0 +1,20 @@
+{
+  "name": "catpoker-playwright",
+  "version": "1.0.0",
+  "description": "Suíte de automação Playwright (TypeScript) para o Cat Planning Poker, com agentes de IA (Claude Code) para exploração e criação de casos de teste.",
+  "scripts": {
+    "test": "playwright test --grep-invert @quota",
+    "test:headed": "playwright test --headed --grep-invert @quota",
+    "test:quota": "playwright test --grep @quota",
+    "test:smoke": "playwright test -c playwright.smoke.config.ts",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "qa", "automação", "testes", "ia", "claude-code"],
+  "author": "Yuri Matheus",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.0.1",
+    "typescript": "^6.0.3"
+  }
+}

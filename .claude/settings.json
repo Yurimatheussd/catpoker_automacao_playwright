@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(npx playwright *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(npm test *)",
+      "Edit(/.claude/skills/write-tests/**)",
+      "Edit(/.claude/skills/explore/**)",
+      "Edit(/.claude/skills/bug-report/**)",
+      "Edit(/.claude/skills/release-notes/**)",
+      "Bash(mkdir -p .claude/skills/bootstrap-automation)",
+      "Edit(/.claude/skills/bootstrap-automation/**)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\yurim\\OneDrive\\Documents\\QA\\catpoker-playwright\\.claude\\skills"
+    ]
+  }
+}
